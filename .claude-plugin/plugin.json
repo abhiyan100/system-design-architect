@@ -1,0 +1,17 @@
+{
+  "name": "system-design-architect",
+  "version": "0.1.0",
+  "description": "Researches industry-standard system design for any project archetype and writes a reusable, decision-driven SYSTEMDESIGN.md before you write code.",
+  "author": {
+    "name": "Abhiyan Poudel"
+  },
+  "license": "MIT",
+  "keywords": [
+    "system-design",
+    "architecture",
+    "research",
+    "planning",
+    "documentation",
+    "design-doc"
+  ]
+}

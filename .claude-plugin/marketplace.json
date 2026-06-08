@@ -1,0 +1,17 @@
+{
+  "name": "system-design-architect",
+  "owner": {
+    "name": "Abhiyan Poudel"
+  },
+  "metadata": {
+    "description": "Plugin that researches and writes reusable, decision-driven system design docs.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "system-design-architect",
+      "source": "./",
+      "description": "Researches industry-standard system design for any project archetype and writes a reusable, decision-driven SYSTEMDESIGN.md before you write code."
+    }
+  ]
+}
